@@ -11,7 +11,7 @@ layout: home
   <p class="crumb"><a href="/research/">Research</a></p>
   <h1>BrainPFN</h1>
   <p>Amortized brain–behaviour prediction via Prior-Data Fitted Networks.</p>
-  <p class="byline"><u>C. A. Barbano</u>, D. Wassermann · Preprint, 2026</p>
+  <p class="byline"><u>C. A. Barbano</u>, D. Wassermann · ICLR 2027</p>
   <p class="project-links"><a href="https://arxiv.org/abs/2611.06934">Paper (arXiv)</a><a href="https://github.com/carloalbertobarbano/BrainPFN">Code</a></p>
 </header>
 
